@@ -12,6 +12,7 @@
 
 # testing
 /coverage
+/reports/
 # test snapshots (Vitest / Jest)
 **/__snapshots__/
 *.snap
@@ -49,7 +50,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 !.env.example
 !.env.test
 
@@ -67,6 +67,7 @@ next-env.d.ts
 # benchmark run outputs (only the committed baseline is tracked)
 bench/rpc-provider-benchmark/results/*.json
 !bench/rpc-provider-benchmark/results/2026-08-20-baseline.json
+bench/card-path-http3/results/*.json
 
 # load test results
 /loadtest/results/
@@ -85,7 +86,6 @@ sbom.json
 
 # editor directories and files
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -102,3 +102,4 @@ ehthumbs.db
 
 # compliance bundles (generated on demand, not committed — only evidence records are committed)
 /compliance-bundles/
+config.bat

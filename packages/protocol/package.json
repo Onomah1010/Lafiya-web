@@ -21,15 +21,17 @@
     "./schemas": {
       "import": "./dist/schemas/index.js",
       "require": "./dist/schemas/index.cjs"
-    }
+    },
+    "./test-vectors/*": "./src/test-vectors/*"
   },
   "files": [
     "dist",
+    "src/test-vectors",
     "README.md"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "node init && tsup",
+    "dev": "node init && tsup --watch",
     "lint": "tsc --noEmit --pretty false",
     "test": "vitest run",
     "test:vectors": "vitest run src/canonicalization.test.ts src/recordHash.test.ts",
